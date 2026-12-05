@@ -9,3 +9,8 @@
 
 /seo/*
   X-Robots-Tag: noindex, nofollow
+
+/assets/brand/enjoy-logo-450.webp
+  Cache-Control: public, max-age=86400
+/assets/brand/enjoy-logo-900.webp
+  Cache-Control: public, max-age=86400
