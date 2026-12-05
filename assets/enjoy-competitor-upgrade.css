@@ -1,0 +1,19 @@
+/* Enjoy Service — upgrade contenuti commerciali e fiducia | 05-12-2026 */
+.es-competitor-upgrade{margin:2.2rem 0;padding:clamp(1.1rem,3vw,2rem);border:1px solid #e6dcc9;border-radius:18px;background:linear-gradient(145deg,#fff 0%,#fbf8f2 100%);color:#242424}
+.es-competitor-upgrade .es-eyebrow{display:block;margin-bottom:.55rem;color:#80622d;font-size:.78rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.es-competitor-upgrade h2{margin:.2rem 0 1rem;line-height:1.2;color:#202020}
+.es-competitor-upgrade h3{margin:.2rem 0 .55rem;line-height:1.25}
+.es-competitor-upgrade p{line-height:1.7}
+.es-upgrade-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.2rem 0}
+.es-upgrade-card{padding:1rem;border:1px solid #e8e0d2;border-radius:13px;background:#fff}
+.es-upgrade-card p{margin:.35rem 0 0}
+.es-upgrade-list{padding-left:1.2rem}
+.es-upgrade-list li{margin:.55rem 0;line-height:1.6}
+.es-upgrade-note{padding:1rem 1.1rem;border-left:4px solid #b38b43;background:#f7f3eb;border-radius:0 10px 10px 0}
+.es-upgrade-steps{counter-reset:esstep;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin:1.2rem 0}
+.es-upgrade-step{padding:1rem;border:1px solid #e8e0d2;border-radius:13px;background:#fff}
+.es-upgrade-step strong{display:block;margin-bottom:.35rem;color:#795d27}
+.es-upgrade-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.es-upgrade-cta a{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 1.15rem;border-radius:9px;background:#795d27;color:#fff;text-decoration:none;font-weight:700}
+.es-upgrade-cta a:focus-visible{outline:3px solid #242424;outline-offset:3px}
+@media(max-width:760px){.es-upgrade-grid,.es-upgrade-steps{grid-template-columns:1fr}.es-competitor-upgrade{margin:1.5rem 0;padding:1.1rem}.es-upgrade-cta{display:grid}.es-upgrade-cta a{width:100%;box-sizing:border-box}}
