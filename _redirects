@@ -26,3 +26,14 @@ https://enjoy-service-cinisello-balsamo.netlify.app/* https://enjoyservicesrl.it
 /aree-servite/monza/ /zone/monza.html 301!
 /aree-servite/milano-nord/ /zone/milano-nord/ 301!
 /aree-servite/* /zone/ 301!
+
+# V3: legacy URLs
+/pulizie-professionali.html /servizi/ 301!
+/pulizie-uffici.html /servizi/pulizie-uffici/ 301!
+/pulizie-condomini.html /servizi/pulizie-condomini/ 301!
+/pulizie-appartamenti.html /servizi/pulizie-appartamenti/ 301!
+/giardinaggio.html /servizi/giardinaggio/ 301!
+/sgomberi.html /servizi/traslochi-sgomberi/ 301!
+/manutenzioni.html /servizi/manutenzioni/ 301!
+/milano.html /zone/milano/ 301!
+/zone-servite/cinisello-balsamo.html /cinisello-balsamo.html 301!
