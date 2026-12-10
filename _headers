@@ -4,7 +4,10 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
 
-/strumenti/*
+/strumenti/seo-top-up-20261122/*
+  X-Robots-Tag: noindex, nofollow
+
+/strumenti/seo-top-v2-20261122/*
   X-Robots-Tag: noindex, nofollow
 
 /seo/*
