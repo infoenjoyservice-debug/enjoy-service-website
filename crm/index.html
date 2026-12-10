@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Enjoy Service PRO | CRM</title>
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/strumenti/assets/style.css">
+<style>
+main{max-width:1000px}
+.crm-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.crm-bar button.secondary,button.secondary{background:white;color:#164b78;border:1px solid #164b78}
+select{display:block;width:100%;padding:.7rem;font:inherit;border:1px solid #71869b;border-radius:5px;background:white}
+.lead{background:white;border:1px solid #d5dfe8;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}
+.lead h3{margin:.2rem 0}
+.lead .meta{color:#4a5d70;font-size:.9rem;margin:0}
+.lead details{margin:.6rem 0}
+.lead pre{background:#f5f8fb;padding:.6rem;border-radius:6px;max-height:320px;overflow:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0 1rem}
+.badge{display:inline-block;padding:.1rem .6rem;border-radius:99px;background:#e3eef8;font-size:.85rem}
+.lead .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+#status{min-height:1.6em;font-weight:600}
+.auth{max-width:420px}
+</style>
+<script defer src="/crm/crm.js"></script>
+</head>
+<body>
+<header><a href="/">Enjoy Service SRL</a><span>CRM interno</span></header>
+<main>
+<h1>Enjoy Service PRO · CRM</h1>
+<p id="status" role="status" aria-live="polite"></p>
+
+<section id="login" class="auth" hidden>
+  <h2>Accedi</h2>
+  <form id="login-form">
+    <label>Email<input type="email" name="email" required autocomplete="username"></label>
+    <label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+    <button>Accedi</button>
+  </form>
+  <p><button type="button" class="secondary" id="show-forgot">Password dimenticata?</button></p>
+  <form id="forgot-form" hidden>
+    <label>Email dell’account<input type="email" name="email" required></label>
+    <button>Invia link di reimpostazione</button>
+  </form>
+  <p class="meta">Accesso riservato al personale Enjoy Service su invito.</p>
+</section>
+
+<section id="set-password" class="auth" hidden>
+  <h2 id="set-password-title">Imposta la password</h2>
+  <form id="set-password-form">
+    <label>Nuova password (min. 8 caratteri)<input type="password" name="password" required minlength="8" autocomplete="new-password"></label>
+    <label>Ripeti password<input type="password" name="confirm" required minlength="8" autocomplete="new-password"></label>
+    <button>Salva e accedi</button>
+  </form>
+</section>
+
+<div id="panel" hidden>
+  <div class="crm-bar">
+    <span id="who" class="badge"></span>
+    <button id="refresh" type="button">Aggiorna</button>
+    <button id="export" type="button">Esporta CSV</button>
+    <button id="logout" type="button" class="secondary">Esci</button>
+  </div>
+  <h2 id="stats"></h2>
+  <div class="grid">
+    <label>Ricerca<input id="search" type="search" placeholder="Nome, email, note…"></label>
+    <label>Fase<select id="filter"><option value="">Tutte le fasi</option></select></label>
+  </div>
+  <div id="rows"></div>
+</div>
+</main>
+</body>
+</html>
