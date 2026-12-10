@@ -17,3 +17,7 @@
   Cache-Control: public, max-age=86400
 /assets/brand/enjoy-logo-900.webp
   Cache-Control: public, max-age=86400
+
+/crm/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
